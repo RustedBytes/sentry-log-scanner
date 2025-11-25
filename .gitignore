@@ -1,0 +1,11 @@
+# Build artifacts
+target/
+
+# IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# macOS files
+.DS_Store
