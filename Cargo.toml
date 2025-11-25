@@ -1,7 +1,7 @@
 [package]
 name = "sentry-log-scanner"
 version = "0.1.0"
-edition = "2021"
+edition = "2024"
 description = "A CLI tool to scan JSON log files and send WARN/ERROR/CRITICAL entries to Sentry"
 license = "MIT"
 
