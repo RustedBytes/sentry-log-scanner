@@ -1733,7 +1733,7 @@ dependencies = [
  "clap",
  "env_logger",
  "log",
- "openssl-sys",
+ "openssl",
  "sentry",
  "serde",
  "serde_json",
